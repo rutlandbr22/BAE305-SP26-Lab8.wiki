@@ -15,7 +15,6 @@ The system was enhanced by implementing a proportional-integral-derivative (PID)
 
 During the lab, a remote-control robot system was modified to incorporate distance sensing and automatic stopping behavior. The outcome was a robot capable of responding dynamically to its environment by stopping or adjusting movement based on proximity to an object.
 
-
 # Methods / Tests
 ## Equipment Used
 * Arduino RedBoard
@@ -52,10 +51,79 @@ distance = (duration * .0343) / 2;
 
 Function:
 * Sends ultrasonic signal and calculates distance
-* Converts time into distance using speed of sound
+* Converts time into distance using the speed of sound
 
 2. Serial Input Control System
 
+botDirection = Serial.readStringUntil(' ');
+
+speed = Serial.readStringUntil(' ');
+
+Function:
+* Allows the user to manually control the robot
+* Reads direction (F, B, L, R, X) and speed input
+
+3. Wireless Communication (Bluetooth)
+
+recvWithEndMarker();
+
+parseData();
+
+Function:
+* Receives commands from external device (HC-05)
+* parse direction and speed values
+* Updates robot movement automatically
+
+4. Motor Control Functions
+
+Right Motor-
+
+void rightMotor(int motorSpeed)
+
+Left Motor-
+
+void leftMotor(int motorSpeed)
+
+Function:
+* Controls direction using HIGH/LOW signals
+* Controls speed using PWM (analogWrite)
+* Positive = forward, Negative = reverse, 0 = stop
+
+5. Movement Logic:
+
+if (botDirection == "F") { ... }
+
+if (botDirection == "B") { ... }
+
+Function:
+* Assigns motor behavior based on the command
+* Ensures correct wheel direction for movement
+
+6. Collision Avoidance (Core Feature):
+
+if (distance < 10.00)
+
+{
+
+  rightMotor(0);
+
+  leftMotor(0);
+
+}
+
+Function:
+* Stops robot when object is closer than 10 cm
+* Prevents collision
+* Implements real-time sensor feedback
+
+7. Data Parsing Function:
+
+void parseData()
+
+Function:
+* Splits incoming Bluetooth data
+* Converts speed into an integer
+* Stores direction and speed separately
 
 
 # Results & Discussion
