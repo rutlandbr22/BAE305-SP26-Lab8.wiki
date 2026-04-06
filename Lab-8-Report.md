@@ -41,9 +41,9 @@ This follows a feedback control loop, where:
 Measured distance → compared to desired distance
 Error → used to adjust motor speed
 
-### Code Structure and Functionality
+## Code Structure and Functionality
 
-1. Sensor Measurement Section
+### 1. Sensor Measurement Section
 
 duration = pulseIn(echoPin, HIGH);
 
@@ -53,17 +53,17 @@ Function:
 * Sends ultrasonic signal and calculates distance
 * Converts time into distance using the speed of sound
 
-2. Serial Input Control System
+### 2. Serial Input Control System
 
 botDirection = Serial.readStringUntil(' ');
 
 speed = Serial.readStringUntil(' ');
 
 Function:
-* Allows the user to manually control the robot
+* Allows the user to control the robot manually
 * Reads direction (F, B, L, R, X) and speed input
 
-3. Wireless Communication (Bluetooth)
+### 3. Wireless Communication (Bluetooth)
 
 recvWithEndMarker();
 
@@ -74,13 +74,13 @@ Function:
 * parse direction and speed values
 * Updates robot movement automatically
 
-4. Motor Control Functions
+### 4. Motor Control Functions:
 
-Right Motor-
+Right Motor
 
 void rightMotor(int motorSpeed)
 
-Left Motor-
+Left Motor
 
 void leftMotor(int motorSpeed)
 
@@ -89,7 +89,7 @@ Function:
 * Controls speed using PWM (analogWrite)
 * Positive = forward, Negative = reverse, 0 = stop
 
-5. Movement Logic:
+### 5. Movement Logic:
 
 if (botDirection == "F") { ... }
 
@@ -99,7 +99,7 @@ Function:
 * Assigns motor behavior based on the command
 * Ensures correct wheel direction for movement
 
-6. Collision Avoidance (Core Feature):
+### 6. Collision Avoidance (Core Feature):
 
 if (distance < 10.00)
 
@@ -116,7 +116,7 @@ Function:
 * Prevents collision
 * Implements real-time sensor feedback
 
-7. Data Parsing Function:
+### 7. Data Parsing Function:
 
 void parseData()
 
