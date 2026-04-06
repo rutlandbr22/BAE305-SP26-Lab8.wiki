@@ -14,10 +14,10 @@ The purpose of this laboratory exercise was to develop a robotic control system 
 The system was enhanced by implementing a proportional-integral-derivative (PID) controller, which continuously adjusts motor output based on the difference between the desired distance (setpoint) and the measured distance. As described in the lab, the PID controller improves system responsiveness and stability by combining proportional, integral, and derivative effects.
 
 During the lab, a remote-control robot system was modified to incorporate distance sensing and automatic stopping behavior. The outcome was a robot capable of responding dynamically to its environment by stopping or adjusting movement based on proximity to an object.
-# Methods/Tests
 
-## Methods / Tests
-### Equipment Used
+
+# Methods / Tests
+## Equipment Used
 * Arduino RedBoard
 * HC-SR04 Ultrasonic Sensor
 * TB6612FNG Motor Driver
@@ -25,7 +25,7 @@ During the lab, a remote-control robot system was modified to incorporate distan
 * Breadboard and jumper wires
 * Arduino IDE
 
-### System Overview
+## System Overview
 The system consists of three main components:
 
 * Sensor (Ultrasonic Sensor)
@@ -47,6 +47,7 @@ Error → used to adjust motor speed
 1. Sensor Measurement Section
 
 duration = pulseIn(echoPin, HIGH);
+
 distance = (duration * .0343) / 2;
 
 Function:
