@@ -1,7 +1,7 @@
 Welcome to the BAE305-SP26-Lab8 wiki!
 # Laboratory 8 - Take Control: The PID Feedback Controller
 * Course: BAE 305 – DC/Microelectronics
-* Date Submitted: 03/09/2026
+* Date Submitted: 04/06/2026
 
 ## Group Members:
 * Brandon Rutland
@@ -11,9 +11,9 @@ Welcome to the BAE305-SP26-Lab8 wiki!
 # Introduction
 The purpose of this laboratory exercise was to develop a robotic control system capable of maintaining a specified distance from an object using feedback control. This was accomplished using an ultrasonic distance sensor as the measurement device and DC motors as actuators.
 
-The system was enhanced by implementing a proportional-integral-derivative (PID) controller, which continuously adjusts motor output based on the difference between the desired distance (setpoint) and the measured distance. As described in the lab, the PID controller improves system responsiveness and stability by combining proportional, integral, and derivative effects .
+The system was enhanced by implementing a proportional-integral-derivative (PID) controller, which continuously adjusts motor output based on the difference between the desired distance (setpoint) and the measured distance. As described in the lab, the PID controller improves system responsiveness and stability by combining proportional, integral, and derivative effects.
 
-During the lab, a remote-control robot system was modified to incorporate distance sensing and automatic stopping behavior. The final outcome was a robot capable of responding dynamically to its environment by stopping or adjusting movement based on proximity to an object.
+During the lab, a remote-control robot system was modified to incorporate distance sensing and automatic stopping behavior. The outcome was a robot capable of responding dynamically to its environment by stopping or adjusting movement based on proximity to an object.
 # Methods/Tests
 
 ## Methods / Tests
