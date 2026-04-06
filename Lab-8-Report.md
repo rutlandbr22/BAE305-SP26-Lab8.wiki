@@ -464,9 +464,9 @@ void parseData() {      // split the data into its parts
 The final values we used for Kp, Ki, and Kd were 15, 2, and 1.
 
 
-
-##
 ## Discussion
+
+For this lab it was broken into two sections. First set up the PID and verify that the code would properly output values from the PID. Once this was done we incorporated the PID to affect the robot. This meant that the PID would now tell the robot to move forward or backwards as error built up. From here all that was left was to change the Kp, Ki, and Kd values for calibration. This was done until the robot responded at a desired speed without excessive overshooting. The final values for this are listed above in the results Final Values.
 
 
 # Conclusion
