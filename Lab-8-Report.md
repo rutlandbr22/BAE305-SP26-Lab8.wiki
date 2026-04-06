@@ -55,41 +55,6 @@ Function:
 
 2. Serial Input Control System
 
-The HC-SR04 ultrasonic sensor was connected to the RedBoard to measure distance. The sensor works by sending ultrasonic pulses and measuring the time required for the signal to reflect off an object and return to the sensor. The travel time of the signal is used to calculate the distance between the sensor and the object.
-
-> * Chart:
-
-<img width="632" height="322" alt="Screenshot 2026-03-09 213811" src="https://github.com/user-attachments/assets/5d30d280-e456-4c21-9c31-c6fa694412ae" />
-
-> * Diagram 1:
-
-![IMG_8668](https://github.com/user-attachments/assets/9aa8071a-7c75-4728-966d-7b655619a02d)
-
-### Motor Driver Setup
-
-The TB6612FNG motor driver was used to control the speed and direction of the two motors. The motor driver acts as an H-Bridge, allowing the Arduino to control motors that require higher current than the microcontroller can supply directly.
-
-> * Diagram 2:
-
-![IMG_8669](https://github.com/user-attachments/assets/f7d52750-902a-4c9e-a7ae-50334c0991b8)
-
-### Motor Speed Control
-
-The motors were programmed to run at three different speeds using PWM signals.
-
-> * Chart 2:
-
-<img width="618" height="210" alt="Screenshot 2026-03-09 223340" src="https://github.com/user-attachments/assets/ac3cb9b2-74f8-4435-a5f9-9daa9aeff614" />
-
-Commands were sent through the serial monitor to control motor movement.
-
-The robot was tested for:
-* forward movement
-* turning left
-* turning right
-* backward movement
-
-### Collision Avoidance Algorithm
 
 
 # Results & Discussion
