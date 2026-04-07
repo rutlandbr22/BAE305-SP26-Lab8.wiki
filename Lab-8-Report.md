@@ -656,4 +656,19 @@ The lab also introduced the concept of PID control, which can further improve sy
 
 ## Reference
 
+References
+* SparkFun Electronics. SparkFun Inventor’s Kit Experiment Guide – Circuit 5B: Remote Control Robot.
+        Available at: https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40
 
+* Arduino. Arduino Language Reference.
+        Available at: https://www.arduino.cc/reference/en/
+
+* Beauregard, B. PID Library for Arduino (PID_v2).
+        Available through Arduino Library Manager
+
+* ChatGPT (OpenAI). Assistance with code development, debugging, and explanation. 2026.
+Used to:
+> * Assist in modifying motor control logic
+> * Implement ultrasonic sensor integration
+> * Develop and refine collision avoidance condition (distance < 10 cm)
+> * Provide explanations of code functionality for documentation
