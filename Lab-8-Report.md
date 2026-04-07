@@ -127,27 +127,27 @@ Function:
 
 # Procedure
 
-Part 1 – PID Use
+### Part 1 – PID Use
 
 In this section, you will make modifications to your Arduino sketch to implement a PID control
 using the distance measurement from the ultrasonic sensor.
 
 1. Open the Arduino IDE and install the PID_v2 Library.
 
-a. Open the Library Manager (Tools>ManageLibraries) and search for PID_V2.
+* a. Open the Library Manager (Tools>ManageLibraries) and search for PID_V2.
 
-b. Install the latest library by Brett Beauregard.
+* b. Install the latest library by Brett Beauregard.
 
 2. Open your robot sketch and modify it according to the following steps:
 
-a. Include the library (#include <PID_v2.h>).
+* a. Include the library (#include <PID_v2.h>).
 
-b. Declare the setpoint, measurement, output, Kp, Ki, and Kd variables as type double.
+* b. Declare the setpoint, measurement, output, Kp, Ki, and Kd variables as type double.
 
 Assign a value between 10 and 20 (cm) to the setpoint and a value between 1 and 5 to
 the Kp. Assign a value of 0 to the rest of the variables you declared in this step.
 
-c. Before the setup function, create the PID instance:
+* c. Before the setup function, create the PID instance:
 
 PID myPID(&measurement, &output, &setpoint, Kp, Ki, Kd, DIRECT);
 
@@ -158,7 +158,7 @@ when the measurement is lower than the set point. You can also use a REVERSE
 parameter, which decreases the output when the measurement is lower than the
 setpoint.
 
-d. Within the setup function, initialize the PID as follows:
+* d. Within the setup function, initialize the PID as follows:
 
 myPID.SetTunings(Kp, Ki, Kd);
 
@@ -166,19 +166,19 @@ myPID.SetMode(AUTOMATIC);
 
 The other mode a PID controller can be set to is MANUAL.
 
-e. Within the loop function, run the PID after obtaining the distance:
+* e. Within the loop function, run the PID after obtaining the distance:
 
 myPID.Compute();
 
 This line will compute the output of the PID according to the tuning and inputs and write
 the output to its pointer.
 
-f. Write the setpoint, measurement, and output values to the serial port to verify the
+* f. Write the setpoint, measurement, and output values to the serial port to verify the
 operation.
 
-g. Verify your code and solve any compilation errors.
+* g. Verify your code and solve any compilation errors.
 
-Part 2 – Keep Your Distance
+### Part 2 – Keep Your Distance
 
 In this section, you will implement the PID controller into the robot movement such that given
 an object in front, the robot will move forward or backward to maintain the desired distance.
@@ -186,7 +186,7 @@ an object in front, the robot will move forward or backward to maintain the desi
 1. Write a function to indicate the robot to move back or forward depending on the measured
 distance.
 
-a. The PID library will return an output value from 0 to 255. Implement a function that
+* a. The PID library will return an output value from 0 to 255. Implement a function that
 obtains this output and moves forward or backward with a convenient. If the object is
 moving too fast or it is too close, the robot should move faster than if the object is
 moving slowly and the robot is at about the right distance.
