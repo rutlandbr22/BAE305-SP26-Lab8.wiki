@@ -654,3 +654,6 @@ By integrating these components, a basic control system was developed that could
 
 The lab also introduced the concept of PID control, which can further improve system performance by enabling smoother and more adaptive responses. These principles are widely used in applications such as autonomous vehicles, robotics, and industrial automation.
 
+## Reference
+
+
